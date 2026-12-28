@@ -12,6 +12,7 @@ tag:
 category: blog
 author: zainpatel
 description: "I took part in the August virtual races in the AWS DeepRacer virtual league in my 3-person team, formed of QB colleagues. This post details what I've learnt from the experience."
+hidden: true
 ---
 
 So, what is AWS DeepRacer? It's Amazon's monthly competition where you train a reinforcement learning model and run it on that months track, ranking yourself against everybody else in the world.

@@ -12,6 +12,7 @@ tag:
 category: blog
 author: zainpatel
 description: "I built a HTTP webserver to forward to a new user-submitted link everyday using Go."
+hidden: true
 ---
 
 I've been eyeing [Go](https://golang.org) on and off for a while now and have been looking for an excuse to build something with it. So when I was tasked with building a URL forwarded and scheduler, I stopped myself from reaching for Python and ran `touch main.go` instead. Here's what I learnt...

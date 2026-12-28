@@ -11,6 +11,7 @@ tag:
 category: blog
 author: zainpatel
 description: "A technical dive into using (i)pdb's post mortem debugging to make debugging Kedro nodes easier"
+hidden: true
 ---
 
 Debugging `kedro` nodes can be hard in certain environments. If you aren't doing your `kedro run` within an IDE that supports debugging, either because it's being run in some other (production?) environment, you prefer the CLI or any other reason, you lose access to being able to jump into the `node`'s scope and debug the exception there.

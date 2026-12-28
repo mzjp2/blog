@@ -8,7 +8,7 @@ tag:
   - kubernetes
   - go
 hidden: true
-projects: true
+projects: false
 
 category: project
 author: zainpatel

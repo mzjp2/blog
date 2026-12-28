@@ -12,4 +12,5 @@ author: zainpatel
 description: Tune in to the Labs to Life webinar series, where I'll be talking about my work as a software engineer in QB/Labs and related ramblings.
 externalLink: https://events.quantumblack.com/labstolifewebinar
 redirect_to: https://events.quantumblack.com/labstolifewebinar
+hidden: true
 ---
