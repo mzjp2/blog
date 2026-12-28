@@ -10,6 +10,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Github covertly launched README's for user profiles. Here's how to get your own and inspire yourself from others."
+hidden: true
 ---
 
 From what I gather, it looks like Github covertly launched a new feature that allows users to create a `README.md` that renders on their user profile page, which is a pretty big shakeup of the github profile page, in my opinion. I heard about it through one of my friends, who heard about it from a friend, who heard about it on Twitter.

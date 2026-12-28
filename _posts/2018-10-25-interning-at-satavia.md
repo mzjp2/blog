@@ -11,6 +11,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Zain Patel, a third year mathematics student at Cambridge, spent his summer interning as a data scientist at Satavia, an up-and-coming tech company focused on providing environmental information to the aviation industry using Machine Learning. Here he shares what he learned"
+hidden: true
 ---
 
 Post here: [http://unicamcareers.edublogs.org/2018/10/25/datascientistintern/](http://unicamcareers.edublogs.org/2018/10/25/datascientistintern/)

@@ -7,7 +7,7 @@
         {% endif %}
 
         {% if site.blog == true %}
-            {% if page.title != "Blog" %}
+            {% if page.title != "Blog" and page.title != "Home" %}
                 <li class="item">
                     <a class="link" href="/blog">Blog</a>
                 </li>
@@ -15,7 +15,7 @@
         {% endif %}
 
         {% if site.projects == true %}
-            {% if page.title != "Projects" %}
+            {% if page.title != "Projects" and page.title != "Home" %}
                 <li class="item">
                     <a class="link" href="/projects">Projects</a>
                 </li>

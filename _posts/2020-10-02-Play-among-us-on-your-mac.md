@@ -10,6 +10,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Among Us has been recently re-kindled and is taking the world by storm, including my group of friends. This post is a quick guide to get Among Us working on your Mac."
+hidden: true
 ---
 
 ![](https://steamcdn-a.akamaihd.net/steam/apps/945360/header.jpg)

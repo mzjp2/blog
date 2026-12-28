@@ -11,6 +11,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Ever needed a convenient bastion/jump-host to something hidden away in your internal private subnets? Have a Kubernetes cluster up and running already? This blog post walks you through how to spin up an OpenSSH server in a pod for easy SSH port-tunneling"
+hidden: true
 ---
 
 I should probably caveat this up-front with the fact that this goes against the raison-d'être of Kubernetes slightly, probably isn't best practice and you most likely shouldn't do this in production. That said -- I have this running in production and am fairly pleased with it and don't feel _too_ ashamed of myself.

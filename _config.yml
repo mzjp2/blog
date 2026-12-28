@@ -29,8 +29,8 @@ disqus:
   categories: [] # only show disqus for posts that have these categories
 
 # if you don't have any of social below, comment the line
-facebook: ZainDov
-twitter: _zainp
+# facebook: ZainDov
+# twitter: _zainp
 # google: mygoogle
 # instagram: myinstagram
 # pinterest: mypinterest

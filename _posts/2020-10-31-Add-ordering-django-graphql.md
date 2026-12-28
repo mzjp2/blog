@@ -11,6 +11,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Django-Graphene provides an OrderingFilter that doesn't really work if you use any other filtering features with Django. This post walks through how I worked around this and implemented an extensible ordering mechanism on my Django GraphQL API, including the ability to filter on custom fields (as opposed to only model fields)"
+hidden: true
 ---
 
 ## The problem

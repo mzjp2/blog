@@ -12,6 +12,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Using Apples new iOS 13 Shortcut Automations alongside IFTTT webhooks to set up automatic fines for snoozing alarms in the morning"
+hidden: true
 ---
 
 With Apples new [iOS 13](https://www.apple.com/ios/ios-13/https://www.apple.com/ios/ios-13/) release comes the much-hyped Shortcut automations, that let you run shortcuts based on a number of triggers.

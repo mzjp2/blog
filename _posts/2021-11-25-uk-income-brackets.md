@@ -8,7 +8,7 @@ tag:
   - salary
   - html
 hidden: true
-projects: true
+projects: false
 
 category: project
 author: zainpatel

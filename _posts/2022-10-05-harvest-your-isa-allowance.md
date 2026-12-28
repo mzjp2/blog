@@ -9,6 +9,7 @@ tag:
 category: blog
 author: zainpatel
 description: "You've probably regularly heard that your ISA allowance is 'use-it-or-lose-it' and that there is nothing more sacred than ensuring that you've used up your ISA allowance for the year because you can't carry it forward. That's true, but like all things with the UK tax system, you can game it to essentially carry forward your allowance as long as you have enough liquid capital"
+hidden: true
 ---
 
 The old maxim that your ISA allowance is 'use-it-or-lose-it' in a given tax year and that there is nothing more sacred than ensuring you've maxed out your ISA is true, _but_ like with all things in the UK tax system, you can work around this and _effectively_ carry forward your ISA allowance if you aren't able to fill it in for a given year, for whatever reason.

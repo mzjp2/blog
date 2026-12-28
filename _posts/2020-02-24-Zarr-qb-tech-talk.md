@@ -14,4 +14,5 @@ author: zainpatel
 description: 
 external_link: https://mybinder.org/v2/gh/mzjp2/presentations/zarr-qb-tech-talk-2020?filepath=Zarr.ipynb
 redirect_to: https://mybinder.org/v2/gh/mzjp2/presentations/zarr-qb-tech-talk-2020?filepath=Zarr.ipynb
+hidden: true
 ---

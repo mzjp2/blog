@@ -9,6 +9,7 @@ tag:
 category: blog
 author: zainpatel
 description: "Increasing your net income using a salary sacrifice (deducting from your salary) sounds unintuitive (for good reason!) but there are a small niche set of scenarios where it does work. This exploits the fact that National Insurance is calculated per pay-period rather than holistically over the tax year as tax is"
+hidden: true
 ---
 
 Too often, when people are asking what to do with their bonuses, the advice given is to divert some of it (using salary sacrifice) to their pension to make use of the tax-relief. This sounds fully correct at first glance, but on closer examination, can sometimes prove to be _less_ tax efficient.
